@@ -1,0 +1,27 @@
+{
+    "version": "0.1.5",
+    "description": "Notes in plain Markdown folders, with tasks, boards, a whiteboard and an agent CLI.",
+    "homepage": "https://github.com/pham-noah/atonacht-revival",
+    "license": "MIT",
+    "innosetup": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/pham-noah/atonacht-revival/releases/download/v0.1.5/atonacht-0.1.5-windows-x64-setup.exe",
+            "hash": "sha256:d78b32cf4172d5dcb6e0408513cdcd704d9625e58e1a62be827ba4c2a6d13689",
+            "bin": [
+                "atonacht.exe",
+                "atonacht-cli.exe"
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/pham-noah/atonacht-revival"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/pham-noah/atonacht-revival/releases/download/v$version/atonacht-$version-windows-x64-setup.exe"
+            }
+        }
+    }
+}
